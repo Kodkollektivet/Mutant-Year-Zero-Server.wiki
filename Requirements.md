@@ -1,1 +1,1 @@
-1. A
+- The user should be able to receive a randomly generated item from a category of their choice(Zone, rotniva..). 
