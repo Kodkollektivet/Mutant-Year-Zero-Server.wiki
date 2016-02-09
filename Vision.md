@@ -16,6 +16,3 @@ tabellerna körs från server
 Språk? 
 Java 
 Spring
-
-
-Böckerna:  https://www.dropbox.com/sh/pri19aotjh0mw49/AABbtoJLrx7oCphtcHx0YYgua?dl=0
