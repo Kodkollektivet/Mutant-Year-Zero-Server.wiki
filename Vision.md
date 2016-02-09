@@ -10,3 +10,9 @@ De moment som ska kunna genereras är:
 I miljön ska det slumpas fram: (se sidorna 39-47)
 1. Rötnivå(radioaktivitet) i zonen 
 2. Moster i zonen
+
+tabellerna körs från server
+
+Språk? 
+Java 
+Spring
